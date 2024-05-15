@@ -3,45 +3,9 @@ In the wiki, you can create a whole slew of pages and connect them. For example 
 
 # You can even make sections
 And each section will be viewable in the navigator.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-..
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-..
-.
-.
-.
-.
-.
-# A Section Down the page
+# A filler section
+# Another filler section
+# A third filler section
+# More filler
+# Even more
+# Section Down the page
