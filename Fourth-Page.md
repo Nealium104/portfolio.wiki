@@ -1,1 +1,1 @@
-You can even link to sections of other pages. For example the [[A third page?#Last Section]]. You can also alias pages, for example by using this syntax: []() which would look like this [Last section](A third page?#Last Section)
+You can even link to sections of other pages. For example the [[A third page?#Last Section]]. You can also alias pages, for example by using this syntax: []() which would look like this [[Last section](A third page?#Last Section)]
