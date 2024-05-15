@@ -1,1 +1,1 @@
-You can even link to sections of other pages. For example the [[A third page?#new section]]
+You can even link to sections of other pages. For example the [[A third page?#A section down the page]]
